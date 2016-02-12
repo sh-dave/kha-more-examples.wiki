@@ -1,0 +1,1 @@
+![](https://github.com/sh-dave/kha-more-examples/blob/gh-pages/system-options-playground/images/windows_opengl2.jpg)
